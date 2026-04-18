@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Un Dev Landais — Développeur web indépendant dans les Landes. Création de sites vitrine, e-commerce, applications sur mesure pour TPE/PME et indépendants." />
+  <meta name="keywords" content="développeur web Landes, site vitrine Landes, création site internet, développement sur mesure, freelance web Landes" />
+  <meta name="author" content="Un Dev Landais" />
+  <meta property="og:title" content="Un Dev Landais — Développeur web indépendant" />
+  <meta property="og:description" content="Des sites web sur mesure, pensés pour votre activité. Développeur web indépendant dans les Landes." />
+  <meta property="og:type" content="website" />
+  <title>Un Dev Landais — Développeur web indépendant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-mark">UDL</span>
+        <span class="nav__logo-text">Un Dev Landais</span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about" class="nav__link">À propos</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#projects" class="nav__link">Projets</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Parlons-en</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg-shapes" aria-hidden="true">
+        <div class="shape shape--1"></div>
+        <div class="shape shape--2"></div>
+        <div class="shape shape--3"></div>
+      </div>
+      <div class="container hero__content">
+        <div class="hero__badge reveal">
+          <span class="badge__dot"></span>
+          Disponible pour de nouveaux projets
+        </div>
+        <h1 class="hero__title reveal reveal--delay-1">
+          Des sites web sur mesure,<br />
+          <em>pensés pour votre activité</em>
+        </h1>
+        <p class="hero__subtitle reveal reveal--delay-2">
+          Développeur web indépendant dans les Landes, je crée des solutions modernes,
+          rapides et adaptées à vos besoins — sans template générique, sans jargon inutile.
+        </p>
+        <div class="hero__actions reveal reveal--delay-3">
+          <a href="#projects" class="btn btn--primary">Voir mes projets</a>
+          <a href="#contact" class="btn btn--outline">Me contacter</a>
+        </div>
+        <div class="hero__stats reveal reveal--delay-4">
+          <div class="stat">
+            <span class="stat__number">10+</span>
+            <span class="stat__label">Projets livrés</span>
+          </div>
+          <div class="stat__divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat__number">100%</span>
+            <span class="stat__label">Sur mesure</span>
+          </div>
+          <div class="stat__divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat__number">Landes</span>
+            <span class="stat__label">Ancré localement</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Découvrir</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about section" id="about">
+      <div class="container about__grid">
+        <div class="about__visual reveal">
+          <div class="about__image-wrap">
+            <div class="about__image-placeholder">
+              <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="100" cy="80" r="40" fill="var(--color-green-light)" />
+                <path d="M40 180 C40 140 160 140 160 180" fill="var(--color-green-light)" />
+              </svg>
+            </div>
+            <div class="about__tag about__tag--1">
+              <span>&#x1F331;</span> Landes, France
+            </div>
+            <div class="about__tag about__tag--2">
+              <span>&#x26A1;</span> Réactif & disponible
+            </div>
+          </div>
+        </div>
+        <div class="about__text">
+          <div class="section__label reveal">À propos</div>
+          <h2 class="section__title reveal">
+            Un développeur humain,<br />pas une agence froide
+          </h2>
+          <p class="about__body reveal">
+            Je m'appelle Yoan, développeur web indépendant basé dans les Landes.
+            Après une reconversion professionnelle, j'ai choisi de mettre mes compétences
+            au service des petites entreprises, artisans et indépendants qui méritent un
+            outil numérique à la hauteur de leur travail.
+          </p>
+          <p class="about__body reveal">
+            Mon approche : <strong>écouter avant de coder</strong>. Comprendre votre
+            activité, vos clients, vos contraintes — puis construire la solution la plus
+            simple et efficace. Pas de package tout-fait, pas de WordPress qui rame,
+            pas de jargon inutile.
+          </p>
+          <div class="about__values reveal">
+            <div class="value">
+              <div class="value__icon">&#x1F3AF;</div>
+              <div>
+                <strong>Sur mesure</strong>
+                <p>Chaque projet est unique, chaque solution aussi.</p>
+              </div>
+            </div>
+            <div class="value">
+              <div class="value__icon">&#x1F91D;</div>
+              <div>
+                <strong>Proximité</strong>
+                <p>Un interlocuteur unique, disponible et à l'écoute.</p>
+              </div>
+            </div>
+            <div class="value">
+              <div class="value__icon">&#x1F680;</div>
+              <div>
+                <strong>Performance</strong>
+                <p>Sites rapides, optimisés, qui convertissent vraiment.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services section section--dark" id="services">
+      <div class="container">
+        <div class="section__header">
+          <div class="section__label reveal">Services</div>
+          <h2 class="section__title reveal">Ce que je crée pour vous</h2>
+          <p class="section__subtitle reveal">
+            Des solutions adaptées à chaque besoin, sans superflu.
+          </p>
+        </div>
+        <div class="services__grid">
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">&#x1F5A5;&#xFE0F;</div>
+            <h3 class="service-card__title">Site vitrine</h3>
+            <p class="service-card__desc">
+              Présentez votre activité avec un site rapide, élégant et optimisé pour
+              le référencement local. La première impression que vos clients auront de vous.
+            </p>
+            <ul class="service-card__list">
+              <li>Design personnalisé</li>
+              <li>SEO intégré</li>
+              <li>Mobile-first</li>
+              <li>Formulaire de contact</li>
+            </ul>
+            <div class="service-card__footer">
+              <span class="service-card__price">À partir de 800€</span>
+            </div>
+          </article>
+
+          <article class="service-card service-card--featured reveal reveal--delay-1">
+            <div class="service-card__badge">Populaire</div>
+            <div class="service-card__icon">&#x1F6D2;</div>
+            <h3 class="service-card__title">E-commerce</h3>
+            <p class="service-card__desc">
+              Vendez en ligne avec une boutique sur mesure, pensée pour la conversion.
+              Paiement sécurisé, gestion des stocks, expérience d'achat fluide.
+            </p>
+            <ul class="service-card__list">
+              <li>Catalogue produits</li>
+              <li>Paiement sécurisé</li>
+              <li>Gestion commandes</li>
+              <li>Tableau de bord</li>
+            </ul>
+            <div class="service-card__footer">
+              <span class="service-card__price">À partir de 1 500€</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal--delay-2">
+            <div class="service-card__icon">&#x2699;&#xFE0F;</div>
+            <h3 class="service-card__title">Application sur mesure</h3>
+            <p class="service-card__desc">
+              Outils métiers, automatisations, interfaces internes — si vous avez
+              un problème répétitif, il y a sûrement une solution numérique simple.
+            </p>
+            <ul class="service-card__list">
+              <li>Outils de gestion</li>
+              <li>Automatisations</li>
+              <li>Intégrations API</li>
+              <li>Tableaux de bord</li>
+            </ul>
+            <div class="service-card__footer">
+              <span class="service-card__price">Sur devis</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal--delay-3">
+            <div class="service-card__icon">&#x1F527;</div>
+            <h3 class="service-card__title">Maintenance & optimisation</h3>
+            <p class="service-card__desc">
+              Votre site existe déjà ? Je l'optimise, le sécurise, le maintiens
+              et l'améliore pour qu'il reste performant dans la durée.
+            </p>
+            <ul class="service-card__list">
+              <li>Mises à jour de sécurité</li>
+              <li>Optimisation vitesse</li>
+              <li>Corrections de bugs</li>
+              <li>Évolutions</li>
+            </ul>
+            <div class="service-card__footer">
+              <span class="service-card__price">À partir de 80€/mois</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section__header">
+          <div class="section__label reveal">Réalisations</div>
+          <h2 class="section__title reveal">Projets récents</h2>
+          <p class="section__subtitle reveal">
+            Un aperçu de ce que je construis — chaque projet est une réponse à un vrai besoin.
+          </p>
+        </div>
+        <div class="projects__grid">
+
+          <article class="project-card reveal">
+            <div class="project-card__image" style="--project-color: #2D6A4F">
+              <div class="project-card__image-content">
+                <svg viewBox="0 0 80 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="5" y="5" width="70" height="50" rx="4" fill="rgba(255,255,255,0.1)" />
+                  <rect x="10" y="12" width="30" height="4" rx="2" fill="rgba(255,255,255,0.6)" />
+                  <rect x="10" y="20" width="20" height="3" rx="2" fill="rgba(255,255,255,0.4)" />
+                  <rect x="10" y="30" width="60" height="20" rx="3" fill="rgba(255,255,255,0.15)" />
+                  <rect x="14" y="34" width="20" height="12" rx="2" fill="rgba(255,255,255,0.3)" />
+                  <rect x="38" y="34" width="12" height="5" rx="2" fill="rgba(255,255,255,0.3)" />
+                  <rect x="38" y="41" width="16" height="3" rx="2" fill="rgba(255,255,255,0.2)" />
+                </svg>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#contact" class="btn btn--white btn--sm">Voir le projet</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">Next.js</span>
+                <span class="tag">Tailwind</span>
+                <span class="tag">Vercel</span>
+              </div>
+              <h3 class="project-card__title">Les Saveurs du Marsan</h3>
+              <p class="project-card__desc">
+                Site vitrine pour un traiteur local dans le Gers. Mise en avant des
+                menus, galerie photo et formulaire de réservation en ligne.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal--delay-1">
+            <div class="project-card__image" style="--project-color: #1B4332">
+              <div class="project-card__image-content">
+                <svg viewBox="0 0 80 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="5" y="5" width="70" height="50" rx="4" fill="rgba(255,255,255,0.1)" />
+                  <rect x="8" y="8" width="64" height="8" rx="2" fill="rgba(255,255,255,0.15)" />
+                  <rect x="10" y="10" width="15" height="4" rx="2" fill="rgba(255,255,255,0.5)" />
+                  <rect x="40" y="10" width="10" height="4" rx="2" fill="rgba(255,255,255,0.3)" />
+                  <rect x="52" y="10" width="10" height="4" rx="2" fill="rgba(255,255,255,0.3)" />
+                  <rect x="8" y="20" width="20" height="30" rx="3" fill="rgba(255,255,255,0.15)" />
+                  <rect x="30" y="20" width="20" height="30" rx="3" fill="rgba(255,255,255,0.15)" />
+                  <rect x="52" y="20" width="20" height="30" rx="3" fill="rgba(255,255,255,0.15)" />
+                  <rect x="12" y="42" width="12" height="4" rx="2" fill="rgba(255,255,255,0.5)" />
+                </svg>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#contact" class="btn btn--white btn--sm">Voir le projet</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">React</span>
+                <span class="tag">Stripe</span>
+                <span class="tag">Node.js</span>
+              </div>
+              <h3 class="project-card__title">Atelier Bois & Co</h3>
+              <p class="project-card__desc">
+                Boutique e-commerce pour un artisan menuisier. Catalogue produits,
+                commandes personnalisées et paiement sécurisé en ligne.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal--delay-2">
+            <div class="project-card__image" style="--project-color: #52B788">
+              <div class="project-card__image-content">
+                <svg viewBox="0 0 80 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="20" y="5" width="40" height="50" rx="4" fill="rgba(255,255,255,0.1)" />
+                  <rect x="32" y="8" width="16" height="3" rx="2" fill="rgba(255,255,255,0.4)" />
+                  <rect x="24" y="15" width="32" height="20" rx="3" fill="rgba(255,255,255,0.15)" />
+                  <rect x="27" y="18" width="10" height="10" rx="2" fill="rgba(255,255,255,0.3)" />
+                  <rect x="40" y="19" width="13" height="3" rx="2" fill="rgba(255,255,255,0.4)" />
+                  <rect x="40" y="24" width="10" height="2" rx="1" fill="rgba(255,255,255,0.3)" />
+                  <rect x="24" y="38" width="32" height="6" rx="3" fill="rgba(255,255,255,0.4)" />
+                  <rect x="24" y="47" width="14" height="5" rx="2" fill="rgba(255,255,255,0.2)" />
+                  <rect x="42" y="47" width="14" height="5" rx="2" fill="rgba(255,255,255,0.2)" />
+                </svg>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#contact" class="btn btn--white btn--sm">Voir le projet</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">PWA</span>
+                <span class="tag">React</span>
+                <span class="tag">API REST</span>
+              </div>
+              <h3 class="project-card__title">Suivi Chantier Pro</h3>
+              <p class="project-card__desc">
+                Application mobile pour une entreprise du BTP. Suivi des chantiers,
+                photos, rapports PDF et synchronisation hors-ligne.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal--delay-3">
+            <div class="project-card__image" style="--project-color: #40916C">
+              <div class="project-card__image-content">
+                <svg viewBox="0 0 80 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="5" y="5" width="70" height="50" rx="4" fill="rgba(255,255,255,0.1)" />
+                  <rect x="10" y="15" width="25" height="25" rx="3" fill="rgba(255,255,255,0.15)" />
+                  <rect x="15" y="20" width="15" height="10" rx="2" fill="rgba(255,255,255,0.3)" />
+                  <rect x="15" y="32" width="10" height="3" rx="2" fill="rgba(255,255,255,0.4)" />
+                  <rect x="40" y="15" width="25" height="11" rx="3" fill="rgba(255,255,255,0.15)" />
+                  <rect x="44" y="18" width="17" height="3" rx="2" fill="rgba(255,255,255,0.4)" />
+                  <rect x="44" y="23" width="12" height="2" rx="1" fill="rgba(255,255,255,0.3)" />
+                  <rect x="40" y="30" width="25" height="10" rx="3" fill="rgba(255,255,255,0.15)" />
+                  <rect x="44" y="33" width="17" height="3" rx="2" fill="rgba(255,255,255,0.4)" />
+                </svg>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#contact" class="btn btn--white btn--sm">Voir le projet</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">Next.js</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Prisma</span>
+              </div>
+              <h3 class="project-card__title">Immobilier Côte Landes</h3>
+              <p class="project-card__desc">
+                Plateforme de gestion et de diffusion d'annonces immobilières pour
+                une agence locale avec filtres avancés et interface admin.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHY ME ===== -->
+    <section class="why section section--sand" id="why">
+      <div class="container">
+        <div class="section__header">
+          <div class="section__label reveal">Pourquoi moi ?</div>
+          <h2 class="section__title reveal">Ce qui me différencie</h2>
+        </div>
+        <div class="why__grid">
+          <div class="why-item reveal">
+            <div class="why-item__number">01</div>
+            <div class="why-item__content">
+              <h3>Un seul interlocuteur</h3>
+              <p>
+                Pas de chef de projet, pas de relais. Vous échangez directement avec
+                la personne qui code. Décisions rapides, zéro perte en ligne.
+              </p>
+            </div>
+          </div>
+          <div class="why-item reveal reveal--delay-1">
+            <div class="why-item__number">02</div>
+            <div class="why-item__content">
+              <h3>Solutions qui durent</h3>
+              <p>
+                Code propre, technologies modernes et éprouvées. Votre site sera
+                maintenable et évolutif — pas un bricolage qu'on jette dans 2 ans.
+              </p>
+            </div>
+          </div>
+          <div class="why-item reveal reveal--delay-2">
+            <div class="why-item__number">03</div>
+            <div class="why-item__content">
+              <h3>Rapport qualité/prix honnête</h3>
+              <p>
+                Tarifs d'indépendant, qualité de professionnel. Sans les frais d'une
+                agence ni les compromis d'un template générique.
+              </p>
+            </div>
+          </div>
+          <div class="why-item reveal reveal--delay-3">
+            <div class="why-item__number">04</div>
+            <div class="why-item__content">
+              <h3>Ancré dans les Landes</h3>
+              <p>
+                Je connais le tissu économique local. Un échange en face-à-face dans
+                votre commune ? Aucun problème.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="why__quote reveal">
+          <blockquote>
+            "Je ne suis pas juste développeur — je suis le solutionneur de problèmes
+            numériques de votre entreprise."
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROCESS ===== -->
+    <section class="process section" id="process">
+      <div class="container">
+        <div class="section__header">
+          <div class="section__label reveal">Comment ça marche</div>
+          <h2 class="section__title reveal">De l'idée au lancement</h2>
+        </div>
+        <div class="process__steps">
+          <div class="process-step reveal">
+            <div class="process-step__num">1</div>
+            <div class="process-step__line" aria-hidden="true"></div>
+            <h3>Échange découverte</h3>
+            <p>On discute de votre projet, vos objectifs, vos contraintes. Gratuit, sans engagement.</p>
+          </div>
+          <div class="process-step reveal reveal--delay-1">
+            <div class="process-step__num">2</div>
+            <div class="process-step__line" aria-hidden="true"></div>
+            <h3>Devis & planning</h3>
+            <p>Je vous envoie une proposition claire : périmètre, délais, tarif. Pas de surprise.</p>
+          </div>
+          <div class="process-step reveal reveal--delay-2">
+            <div class="process-step__num">3</div>
+            <div class="process-step__line" aria-hidden="true"></div>
+            <h3>Conception & développement</h3>
+            <p>Je construis votre solution, avec des points d'étape réguliers pour rester alignés.</p>
+          </div>
+          <div class="process-step reveal reveal--delay-3">
+            <div class="process-step__num">4</div>
+            <h3>Livraison & suivi</h3>
+            <p>Mise en ligne, formation à l'utilisation et accompagnement après le lancement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA / CONTACT ===== -->
+    <section class="contact section section--dark" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <div class="section__label reveal">Contact</div>
+          <h2 class="contact__title reveal">
+            Parlons de<br /><em>votre projet</em>
+          </h2>
+          <p class="contact__body reveal">
+            Que ce soit une idée floue ou un cahier des charges détaillé, je suis là
+            pour vous aider à avancer. Premier échange toujours gratuit.
+          </p>
+          <div class="contact__details reveal">
+            <a href="mailto:contact@undevlandais.fr" class="contact__link">
+              <span class="contact__link-icon">&#x2709;&#xFE0F;</span>
+              contact@undevlandais.fr
+            </a>
+            <a href="tel:+33600000000" class="contact__link">
+              <span class="contact__link-icon">&#x1F4DE;</span>
+              06 00 00 00 00
+            </a>
+            <div class="contact__link">
+              <span class="contact__link-icon">&#x1F4CD;</span>
+              Landes, Nouvelle-Aquitaine
+            </div>
+          </div>
+        </div>
+        <form class="contact__form reveal" id="contactForm" novalidate>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="name" class="form__label">Votre nom *</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form__input"
+                placeholder="Jean Dupont"
+                required
+                autocomplete="name"
+              />
+            </div>
+            <div class="form__group">
+              <label for="email" class="form__label">Email *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form__input"
+                placeholder="jean@exemple.fr"
+                required
+                autocomplete="email"
+              />
+            </div>
+          </div>
+          <div class="form__group">
+            <label for="subject" class="form__label">Votre besoin</label>
+            <select id="subject" name="subject" class="form__input form__select">
+              <option value="">-- Choisir un service --</option>
+              <option value="vitrine">Site vitrine</option>
+              <option value="ecommerce">Site e-commerce</option>
+              <option value="app">Application sur mesure</option>
+              <option value="maintenance">Maintenance / optimisation</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label for="message" class="form__label">Votre projet *</label>
+            <textarea
+              id="message"
+              name="message"
+              class="form__input form__textarea"
+              placeholder="Décrivez votre projet en quelques lignes..."
+              required
+              rows="5"
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+            <span class="btn__text">Envoyer le message</span>
+            <span class="btn__loading" hidden>Envoi en cours...</span>
+          </button>
+          <p class="form__legal">
+            Vos données ne sont utilisées que pour répondre à votre demande.
+          </p>
+          <div class="form__success" id="formSuccess" hidden>
+            <span>&#x2705;</span>
+            Message envoyé ! Je vous réponds sous 24h.
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__content">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo">
+          <span class="nav__logo-mark">UDL</span>
+          <span class="nav__logo-text">Un Dev Landais</span>
+        </a>
+        <p class="footer__tagline">Artisan du web dans les Landes</p>
+      </div>
+      <nav class="footer__nav" aria-label="Navigation pied de page">
+        <ul>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projets</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer__social">
+        <a href="#" class="social-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2025 Un Dev Landais — Développé avec soin dans les Landes</p>
+        <p>
+          <a href="#">Mentions légales</a> ·
+          <a href="#">Politique de confidentialité</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
