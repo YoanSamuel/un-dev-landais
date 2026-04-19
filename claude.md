@@ -1,107 +1,79 @@
-# CLAUDE.md —Un dev landais
+# CLAUDE.md — Un Dev Landais
 
-Behavioral guidelines + project-specific instructions for Claude Code on this project.
-
-**Tradeoff:** These guidelines bias toward caution over speed. For trivial tasks, use judgment.
+Behavioral guidelines for Claude Code on this project.
 
 ---
 
 ## 1. Think Before Coding
 
-**Don't assume. Don't hide confusion. Surface tradeoffs.**
-
 Before implementing:
-- State your assumptions explicitly. If uncertain, ask.
-- If multiple interpretations exist, present them — don't pick silently.
-- If a simpler approach exists, say so. Push back when warranted.
-- If something is unclear, stop. Name what's confusing. Ask.
 
-**Un dev Landais specifics:**
-- Toujours vérifier si une feature touche le flow de paiement Stripe Connect avant d'implémenter. En cas de doute, demander.
-- Les règles métier (commission, annulation, validation chef) sont la source de vérité. Ne jamais les contourner ou les simplifier sans demander.
-- Si un choix impacte le modèle de données Prisma, le dire avant de coder — les migrations sont coûteuses.
+- State assumptions explicitly. If uncertain, ask.
+- If multiple interpretations exist, present them — don't pick silently.
+- If a simpler approach exists, say so.
+
+**Project specifics:**
+
+- Ce site est une vitrine professionnelle statique (HTML/CSS/JS vanilla).
+- Pas de build tool, pas de bundler — tout doit fonctionner en ouvrant `index.html` directement.
+- Le formulaire de contact pointe vers un faux endpoint pour l'instant. Avant d'intégrer un service réel (Formspree, Resend, etc.), demander lequel est préféré.
 
 ---
 
 ## 2. Simplicity First
 
-**Minimum code that solves the problem. Nothing speculative.**
-
-- No features beyond what was asked.
-- No abstractions for single-use code.
-- No "flexibility" or "configurability" that wasn't requested.
-- No error handling for impossible scenarios.
-- If you write 200 lines and it could be 50, rewrite it.
-
-Ask yourself: "Would a senior engineer say this is overcomplicated?" If yes, simplify
+- Stack volontairement simple : HTML sémantique + CSS custom properties + JS vanilla.
+- Pas de frameworks (React, Vue) sauf si l'utilisateur le demande explicitement.
+- Pas de dépendances npm. Pas de `package.json`.
+- Les polices Google Fonts sont chargées via CDN — ne pas les bundler localement sauf demande.
 
 ---
 
 ## 3. Surgical Changes
 
-**Touch only what you must. Clean up only your own mess.**
-
-When editing existing code:
-- Don't "improve" adjacent code, comments, or formatting.
-- Don't refactor things that aren't broken.
-- Match existing style, even if you'd do it differently.
-- If you notice unrelated dead code, mention it — don't delete it.
-
-When your changes create orphans:
-- Remove imports/variables/functions that YOUR changes made unused.
-- Don't remove pre-existing dead code unless asked.
-
-The test: Every changed line should trace directly to the user's request.
-
-**Petit Chef specifics:**
-- Ne jamais modifier le schéma Prisma sans que ce soit explicitement demandé ou nécessaire pour la tâche en cours.
-- Ne pas toucher aux composants shadcn/ui déjà configurés sauf si la tâche le requiert.
-- Les fichiers dans `src/lib/` (db, stripe, email, auth config) sont des fondations — modifications uniquement si la tâche le justifie.
+- Ne pas refactorer le CSS existant sauf si la tâche le requiert.
+- Le système de design repose sur les custom properties dans `:root` de `styles.css` — les modifier impacte tout le site.
+- `script.js` est intentionnellement sans modules ES. Ne pas introduire d'`import/export` sans raison.
 
 ---
 
-## 4. Goal-Driven Execution
+## 4. Design System
 
-**Define success criteria. Loop until verified.**
+Palette de couleurs principale :
+- `--color-green` : #2D6A4F (vert principal, CTAs)
+- `--color-green-dark` : #1B4332 (hover states)
+- `--color-green-light` : #74C69D (accents, textes sur fond sombre)
+- `--color-sand` : #F5F0E8 (section de fond claire)
+- `--color-dark` : #111827 (sections sombres)
 
-Transform tasks into verifiable goals:
-- "Add validation" → "Write Zod schema, test with invalid inputs, verify error messages"
-- "Fix the bug" → "Reproduce it, write a test, make it pass"
-- "Add a page" → "Page renders, data loads, responsive on mobile, navigation works"
+Typographie :
+- `Inter` pour le corps de texte
+- `Playfair Display` pour les titres (`h1`, `h2`, `.hero__title`, `.contact__title`)
 
-For multi-step tasks, state a brief plan:
-```
-1. [Step] → verify: [check]
-2. [Step] → verify: [check]
-3. [Step] → verify: [check]
-```
+---
 
-Strong success criteria let you loop independently. Weak criteria ("make it work") require constant clarification.
+## 5. SEO & Performance
 
+- Les balises `<meta>` dans `<head>` sont à garder à jour si le contenu change.
+- Les images ajoutées doivent avoir un attribut `alt` descriptif.
+- Préférer les SVG inline aux images raster pour les icônes.
+- Les polices sont chargées avec `preconnect` — ne pas supprimer ces balises.
 
-### Commits
+---
+
+## 6. Contenu & Tonalité
+
+- Contenu UI : **français**, ton humain et orienté client.
+- Code, variables, commits : **anglais**.
+- Tonalité : professionnelle mais chaleureuse, jamais corporate-froide.
+- Positionnement clé : "solutionneur de problèmes numériques", pas juste "développeur".
+
+---
+
+## 7. Commits
+
 Format conventional commits :
-- `feat(booking): add reservation flow`
-- `fix(auth): handle expired sessions`
-- `chore(prisma): add migration for reviews`
-- `style(landing): responsive hero section`
-
-### Langue
-- Code, noms de variables, commentaires : **anglais**
-- Contenu UI visible par l'utilisateur : **français**
-- Messages de commit : **anglais**
-
----
-
-## 6. Pièges à éviter
-
-- **Ne pas hardcoder le taux de commission.** Toujours lire depuis la config/DB.
-- **Ne pas exposer les données Stripe** (clés, IDs de paiement) côté client.
-- **Ne pas oublier les checks de rôle.** Un client ne doit jamais accéder aux routes chef, et inversement.
-- **Ne pas fetch des données côté client quand un Server Component suffit.**
-- **Ne pas créer de composant wrapper inutile.** Si shadcn/ui fait le job, l'utiliser directement.
-- **Ne pas ignorer les états de chargement et d'erreur.** Chaque page/composant async doit avoir un loading.tsx et error.tsx (ou Suspense/ErrorBoundary).
-
----
-
-**Ces guidelines fonctionnent si :** les diffs sont propres et ciblés, pas de refactoring surprise, les questions arrivent avant l'implémentation (pas après les erreurs), et chaque PR peut se résumer en une phrase.
+- `feat(hero): add animated badge`
+- `fix(form): validate email before submit`
+- `style(services): adjust card padding on mobile`
+- `content(projects): update project descriptions`
